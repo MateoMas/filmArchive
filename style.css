@@ -81,7 +81,7 @@ main {
     justify-content: center;
     background-color: #fff;
     border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);   
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
     font-size: small;
 }
 
@@ -102,7 +102,8 @@ main img {
     object-fit: fill;
 }
 
-.boton1, .boton2 {
+.boton1,
+.boton2 {
     background-color: #fff;
     color: #b11b1b;
     padding: 5px 10px;
@@ -114,7 +115,8 @@ main img {
     border: solid 2px black;
 }
 
-.boton1:hover, .boton2:hover {
+.boton1:hover,
+.boton2:hover {
     background-color: #b11b1b;
     color: #fff;
 }
@@ -127,4 +129,89 @@ main img {
 .boton2 {
     position: absolute;
     right: 20px;
+}
+
+main div button {
+    background-color: #b11b1b;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    cursor: pointer;
+    border: solid 2px black;
+}
+
+main div button:hover {
+    background-color: #fff;
+    color: #b11b1b;
+}
+
+.detalles {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+    gap: 20px;
+    width: 100%;
+    align-items: center;
+    padding: 20px;
+    border: solid 1px #b11b1b;
+}
+
+.div1 {
+    grid-area: 1 / 1 / 2 / 2;
+    display: flex;
+    justify-content: center;
+    transform: translateX(-50%);
+    margin-left: 50%;
+}
+
+.tituloPrincipal {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    cursor: pointer;
+}
+
+.div2 {
+    border-radius: 10px;
+    justify-content: center;
+    padding: 10px;
+    border: solid 1px #b11b1b;
+    grid-area: 1 / 2 / 2 / 3;
+    display: flex;
+}
+
+.div3 {
+    justify-content: center;
+    grid-area: 2 / 1 / 3 / 3;
+    display: flex;
+}
+
+.div4 {
+    justify-content: center;
+    border-radius: 10px;
+    padding: 10px;
+    border: solid 1px #b11b1b;
+    grid-area: 3 / 1 / 4 / 2;
+    display: flex;
+}
+
+.div5 {
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    padding: 10px;
+    border: solid 1px #b11b1b;
+    grid-area: 3 / 2 / 4 / 3;
+}
+
+.detalles img {
+    width: 150px;
+    height: 220px;
+    border-radius: 10%;
+    object-fit: fill;
 }
